@@ -2,6 +2,8 @@
 
 Proyecto del curso **Programación para Análisis y Gestión de Datos 2026-20** (Caso 16, cruce **SUSALUD × SINADEF**).
 
+(Nota: No es posible subir registro de sinadef debido a su tamaño, más de 300mb)
+
 ## Objetivo del proyecto
 Proyectar cuántos afiliados tendrá cada seguro de salud en el Perú entre 2026 y 2035 y responder una pregunta de decisión: **¿qué aseguradora pública, SIS o EsSalud, necesitará más presupuesto?**
 
